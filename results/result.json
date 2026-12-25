@@ -1,0 +1,17 @@
+{
+ "name": "uab_adda",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.4274,
+ "chance": 0.0267,
+ "first10_loss": 1.00301,
+ "last10_loss": 0.06344,
+ "gpu_h": 0.006,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:56",
+ "notes": "ADDA (Tzeng et al. 2017): source model, then a target encoder initialised from it is trained to fool a feature discriminator (GAN loss, inverted labels); classifier frozen; 1:1 updates; source 26716 labelled, target 26716 unlabelled corrupted, test 6699; adaptation 1500 steps; seed 777"
+}
